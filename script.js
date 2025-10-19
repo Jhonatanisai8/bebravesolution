@@ -522,4 +522,4 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-console.log('🚀 DevSoft J&A - Website loaded successfully!');
+console.log('🚀 BeBraveSolution - Website loaded successfully!');
